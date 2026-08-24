@@ -28,6 +28,20 @@ Link Saver is a fast, offline desktop bookmark manager with local smart-tag sugg
 
 The application makes no network requests of its own. A URL leaves Link Saver only when you explicitly open it.
 
+## Application tour
+
+### Library
+
+![Library view with saved links, search, filters, and smart tags](https://raw.githubusercontent.com/nikita9/LinkSaver/main/docs/images/link-saver-library.png)
+
+### Smart tag suggestions
+
+![Add Link view showing smart tag suggestions](https://raw.githubusercontent.com/nikita9/LinkSaver/main/docs/images/link-saver-smart-tags.png)
+
+### Stats and data portability
+
+![Manage view with statistics, import, export, and local storage details](https://raw.githubusercontent.com/nikita9/LinkSaver/main/docs/images/link-saver-manage.png)
+
 ## Project links
 
 - [Source repository](https://github.com/nikita9/LinkSaver)
